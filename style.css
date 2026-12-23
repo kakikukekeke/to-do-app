@@ -117,3 +117,13 @@ button {
     width: 30px;
     height: auto;
 }
+
+#task_input {
+    min-width: 0;
+    flex: 1;
+}
+
+#add {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
