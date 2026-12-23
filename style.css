@@ -92,12 +92,15 @@ body {
     padding: 10px 20px;
     border-radius: 6px;
     background-color: white;
+    display: flex;
+    align-items: center;
 }
 
 .chek_list input[type="checkbox"] {
     width: 16px;
     height: 16px;
 }
+
 
 .chek_list label {
     display: flex;
