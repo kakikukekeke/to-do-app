@@ -79,6 +79,18 @@ button.addEventListener("click", function () {
         }
 
     })
+    img.addEventListener("click", function () {
+
+        const index = task.findIndex(function (item) {
+            return item.name === span.textContent;
+        });
+        if (index !== -1) {
+            li.remove();
+            task.splice(index, 1)
+            console.log(task);
+            localStorage.setItem("task", JSON.stringify(task));
+        }
+    });
 
 
 });
